@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>合掌村雪季五日行程</title>
+<meta name="description" content="2027年1月16日到20日，金澤、高山、合掌村五天四夜，附不含五辛的奶蛋素餐食安排">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --snow:#f2f6f9; --drift:#dde7ee; --night:#1b2a41; --ink:#22324a; --slate:#52647a;
+  --pole:#c5302a; --lamp:#f4bd57; --cedar:#2f5d56;
+  --head:"LXGW WenKai TC","Kaiti TC","DFKai-SB",serif;
+  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--snow);color:var(--ink);font:400 1.0625rem/1.75 var(--body)}
+a{color:#1d5a8f;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--pole);outline-offset:3px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+.wrap{max-width:46rem;margin-inline:auto;padding-inline:1.25rem}
+
+.hero{background:var(--night);color:#fff;overflow:hidden}
+.hero .wrap{padding-top:clamp(2.5rem,8vw,4.5rem)}
+.hero h1{font:700 clamp(2.6rem,11vw,5rem)/1.12 var(--head)}
+.hero p{margin-top:1rem;max-width:32rem;color:#d5e0ec}
+.hero svg{display:block;width:100%;height:auto;margin-top:1rem}
+
+nav{position:sticky;top:0;z-index:5;background:var(--snow);border-bottom:1px solid #c5d3de}
+nav .wrap{display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{flex:1 0 auto;padding:.8rem .7rem;text-align:center;text-decoration:none;color:var(--ink);font-weight:500;white-space:nowrap}
+nav a:hover{background:var(--drift)}
+nav a[aria-current]{box-shadow:inset 0 -4px var(--pole)}
+
+.day{padding-top:3.5rem}
+.day h2{font:700 clamp(1.7rem,6vw,2.3rem)/1.3 var(--head)}
+.day .date{color:var(--slate);font-weight:500}
+.today .date::after{content:"今天";margin-left:.6rem;padding:.1rem .5rem;background:var(--lamp);color:var(--night);font-weight:700}
+
+/* 雪地路邊的紅白標柱，當作時間軸 */
+.route{position:relative;list-style:none;margin-top:1.5rem;padding:0 0 .5rem 2.6rem}
+.route::before{content:"";position:absolute;left:.55rem;top:.2rem;bottom:0;width:.8rem;border-radius:.4rem .4rem 0 0;
+  background:repeating-linear-gradient(var(--pole) 0 2.2rem,#fff 2.2rem 4.4rem);border:1px solid #a9b8c5}
+.route li{padding-bottom:1.35rem}
+.route time,.route .when{display:block;font-weight:700;font-variant-numeric:tabular-nums;color:var(--night)}
+.route small{display:block;font-size:.94rem;color:var(--slate)}
+
+.facts{display:grid;grid-template-columns:4.2rem 1fr;gap:.7rem 1rem;margin-top:.5rem;padding:1.2rem 0 0;border-top:2px solid var(--night)}
+.facts dt{font-weight:700}
+.facts dd small{display:block;color:var(--slate);font-size:.94rem}
+.snowplan{margin-top:1.4rem;padding:1rem 1.2rem;background:var(--drift)}
+
+.block{padding-block:3.5rem 0}
+.block h2{font:700 clamp(1.7rem,6vw,2.3rem)/1.3 var(--head);margin-bottom:.8rem}
+.card-ja{margin-top:1.2rem;padding:1.4rem;background:#fff;border:3px solid var(--night)}
+.ja{font-size:1.3rem;line-height:1.8;font-weight:500}
+.ja p+p{margin-top:.6rem}
+button{margin-top:1.1rem;padding:.75rem 1.3rem;border:0;background:var(--night);color:#fff;font:500 1rem var(--body);cursor:pointer}
+button:hover{background:#2c4265}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:1.5rem;background:#fff;color:#000;overflow:auto}
+dialog .ja{max-width:44rem;margin:auto;font-size:clamp(1.6rem,6.5vw,2.6rem);line-height:1.6}
+
+.todo{list-style:none;padding:0;margin-top:1rem}
+.todo li{border-top:1px solid #c5d3de}
+.todo label{display:grid;grid-template-columns:1.5rem 1fr;gap:.8rem;padding:.9rem 0;cursor:pointer}
+.todo input{width:1.3rem;height:1.3rem;margin:.25rem 0 0;accent-color:var(--cedar)}
+.todo small{display:block;color:var(--slate);font-size:.94rem}
+.todo input:checked+span{color:var(--slate);text-decoration:line-through}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:1rem}
+th,td{padding:.7rem .8rem .7rem 0;text-align:left;border-top:1px solid #c5d3de;vertical-align:top}
+td:last-child,th:last-child{text-align:right;padding-right:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+tfoot td{font-weight:700;border-top:2px solid var(--night)}
+footer{margin-top:4rem;padding-block:2rem 3rem;background:var(--night);color:#d5e0ec;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,button{display:none}.hero{color:#000;background:none}.hero p{color:#000}.hero svg{display:none}.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>合掌村<br>雪季五日</h1>
+    <p>2027年1月16日到20日，從小松進出，走金澤、高山、合掌村。一人旅行，奶蛋素，不吃五辛</p>
+  </div>
+  <svg viewBox="0 0 1200 330" role="img" aria-label="雪夜裡三棟亮著燈的茅草屋">
+    <path d="M0 210 170 90 300 180 470 50 660 190 830 80 1010 185 1200 95V330H0Z" fill="#263a57"/>
+    <g fill="#dfe9f1">
+      <path d="M250 280 365 105 480 280 455 280 365 142 275 280Z"/><path d="M520 300 670 70 820 300 788 300 670 118 552 300Z"/><path d="M850 280 950 128 1050 280 1028 280 950 161 872 280Z"/>
+    </g>
+    <g fill="#4a3b34"><path d="M275 280 365 142 455 280Z"/><path d="M552 300 670 118 788 300Z"/><path d="M872 280 950 161 1028 280Z"/></g>
+    <g fill="#f4bd57">
+      <path d="M350 188h30v24h-30zM325 236h32v28h-32zM373 236h32v28h-32z"/>
+      <path d="M654 166h32v28h-32zM626 214h36v30h-36zM678 214h36v30h-36zM600 262h40v32h-40zM650 262h40v32h-40zM700 262h40v32h-40z"/>
+      <path d="M938 200h24v20h-24zM916 240h28v26h-28zM956 240h28v26h-28z"/>
+    </g>
+    <path d="M0 285C160 255 300 290 480 282S760 312 900 286 1100 272 1200 290V331H0Z" fill="#f2f6f9"/>
+    <g fill="#fff"><circle cx="90" cy="60" r="4"/><circle cx="210" cy="30" r="3"/><circle cx="330" cy="70" r="4"/><circle cx="560" cy="40" r="3"/><circle cx="740" cy="55" r="4"/><circle cx="900" cy="35" r="3"/><circle cx="1090" cy="50" r="4"/><circle cx="140" cy="170" r="3"/><circle cx="500" cy="150" r="4"/><circle cx="850" cy="150" r="3"/><circle cx="1110" cy="170" r="4"/><circle cx="215" cy="225" r="3"/></g>
+  </svg>
+</header>
+
+<nav aria-label="行程日期"><div class="wrap">
+  <a href="#d16">16 六</a><a href="#d17">17 日</a><a href="#d18">18 一</a><a href="#d19">19 二</a><a href="#d20">20 三</a><a href="#card">點餐字卡</a><a href="#todo">行前</a>
+</div></nav>
+
+<main class="wrap">
+<section class="day" id="d16" data-date="2027-01-16">
+  <p class="date">1月16日 星期六</p><h2>桃園到金澤</h2>
+  <ol class="route">
+    <li><time>06:35</time>長榮BR158從桃園起飛</li>
+    <li><time>10:25</time>抵達小松機場<small>機場巴士到金澤站約45分鐘，1,300円</small></li>
+    <li><span class="when">約12:15</span>到金澤，先去飯店放行李</li>
+    <li><span class="when">下午</span>近江町市場逛街，再到東茶屋街<small>傍晚點燈時留在茶屋街</small></li>
+  </ol>
+  <dl class="facts">
+    <dt>午餐</dt><dd><a href="https://maps.google.com/maps?cid=3736374607735976716">健康食工房たかの</a><small>全植物性，點餐時說「五葷抜き」。離市中心較遠，搭計程車</small></dd>
+    <dt>晚餐</dt><dd><a href="https://maps.google.com/maps?cid=3228701056728152399">Barrier</a>精進套餐，6,900円<small>先寫信確認能不能去除五辛</small></dd>
+    <dt>住宿</dt><dd><a href="https://www.booking.com/hotel/jp/torifito-kanazawa.html?aid=8132308&amp;checkin=2027-01-16&amp;checkout=2027-01-17&amp;no_rooms=1&amp;group_adults=2&amp;selected_currency=JPY&amp;label=mcp_rid-9128103b1ee9d1f5">HOTEL TORIFITO KANAZAWA</a><small>金澤站步行約6分鐘。連結預設2人，訂房時改成1人</small></dd>
+  </dl>
+</section>
+
+<section class="day" id="d17" data-date="2027-01-17">
+  <p class="date">1月17日 星期日</p><h2>金澤到高山</h2>
+  <ol class="route">
+    <li><time>08:10</time>金澤站搭巴士<small>週日又遇合掌村點燈日，這班最早訂</small></li>
+    <li><time>10:25</time>到高山，飯店放行李</li>
+    <li><span class="when">12:00前</span>宮川朝市<small>中午收攤</small></li>
+    <li><span class="when">下午</span>高山老街、飛驒之里</li>
+  </ol>
+  <dl class="facts">
+    <dt>午餐</dt><dd><a href="https://maps.google.com/maps?cid=11095443637434899313">角正</a>精進料理<small>完全預約制，0577-32-0174。確認五辛，以及收不收一個人</small></dd>
+    <dt>晚餐</dt><dd><a href="https://maps.google.com/maps?cid=17706544849313534554">Amica超市</a>買簡單的食物</dd>
+    <dt>住宿</dt><dd><a href="https://www.booking.com/hotel/jp/hoteruwu-zhu-zhuang-gao-shan-yi-qian.html?aid=8132308&amp;checkin=2027-01-17&amp;checkout=2027-01-19&amp;no_rooms=1&amp;group_adults=1&amp;selected_currency=JPY&amp;label=mcp_rid-23cfcb9bdc3de0f9">Hotel Kuretakeso高山站前</a><small>連住兩晚，含早餐，巴士站步行約6分鐘</small></dd>
+  </dl>
+</section>
+
+<section class="day" id="d18" data-date="2027-01-18">
+  <p class="date">1月18日 星期一</p><h2>合掌村一日</h2>
+  <ol class="route">
+    <li><time>08:50</time>高山搭巴士</li>
+    <li><time>09:40</time>到合掌村，先上展望台<small>接駁車9:00到15:40，每20分鐘一班，單程300円</small></li>
+    <li><span class="when">約11:00</span>早點吃午餐，避開排隊</li>
+    <li><span class="when">下午</span>和田家、村內散步<small>屋內地板很冰，穿厚襪</small></li>
+    <li><time>17:25</time>等村子亮燈後搭車離開</li>
+    <li><time>18:15</time>回到高山</li>
+  </ol>
+  <dl class="facts">
+    <dt>午餐</dt><dd><a href="https://maps.google.com/maps?cid=5261359971753289941">いろり</a>素食套餐或烤豆腐定食<small>請店家不放蔥，確認高湯。營業到14:00，不定休，個人用食べログ預約</small></dd>
+    <dt>晚餐</dt><dd>壽壽屋（寿々や）精進味噌鍋<small>湯底和蔥確認沒問題才吃，不行就去Amica超市</small></dd>
+    <dt>住宿</dt><dd>Hotel Kuretakeso高山站前，第二晚</dd>
+  </dl>
+  <p class="snowplan"><strong>雪太大時：</strong>提早搭15:15的車，16:05到高山。如果道路封閉，就取消合掌村，留在高山</p>
+</section>
+
+<section class="day" id="d19" data-date="2027-01-19">
+  <p class="date">1月19日 星期二</p><h2>高山回金澤</h2>
+  <ol class="route">
+    <li><time>09:10</time>高山搭直達巴士<small>預估11點多到，訂票時確認抵達時間</small></li>
+    <li><span class="when">中午</span>飯店放行李，再去吃飯</li>
+    <li><span class="when">下午</span>兼六園看雪吊<small>17:00關門</small></li>
+  </ol>
+  <dl class="facts">
+    <dt>午餐</dt><dd><a href="https://maps.google.com/maps?cid=3736374607735976716">健康食工房たかの</a><small>吃完搭車去兼六園</small></dd>
+    <dt>晚餐</dt><dd><a href="https://maps.google.com/maps?cid=3228701056728152399">Barrier</a>，或再吃一次たかの</dd>
+    <dt>住宿</dt><dd><a href="https://www.booking.com/hotel/jp/torifito-kanazawa.html?aid=8132308&amp;checkin=2027-01-19&amp;checkout=2027-01-20&amp;no_rooms=1&amp;group_adults=1&amp;selected_currency=JPY&amp;label=mcp_rid-4230f9c91f6a802c">HOTEL TORIFITO KANAZAWA</a></dd>
+  </dl>
+</section>
+
+<section class="day" id="d20" data-date="2027-01-20">
+  <p class="date">1月20日 星期三</p><h2>金澤回桃園</h2>
+  <ol class="route">
+    <li><span class="when">08:30前</span>金澤站搭機場巴士<small>約45分鐘，雪天再提早</small></li>
+    <li><time>11:45</time>長榮BR157從小松起飛</li>
+    <li><time>14:25</time>抵達桃園</li>
+  </ol>
+</section>
+
+<section class="block" id="card">
+  <h2>點餐時給店員看</h2>
+  <p>意思是：我吃素，不吃肉、魚、海鮮和魚高湯，也不吃蒜、蔥、洋蔥、韭菜和蕗蕎，請不要撒蔥花，蛋和奶可以</p>
+  <div class="card-ja"><div class="ja" lang="ja" id="ja">
+    <p>私はベジタリアンです。</p>
+    <p>肉・魚・魚介類、かつおだしなど魚のだしは食べられません。</p>
+    <p>にんにく・ねぎ・玉ねぎ・にら・らっきょうも食べられません。薬味のねぎも入れないでください。</p>
+    <p>卵と乳製品は大丈夫です。</p>
+  </div><button type="button" id="open">放大給店員看</button></div>
+  <dialog id="big" aria-label="日文點餐字卡"><div class="ja" lang="ja"></div><button type="button" id="close">關閉</button></dialog>
+</section>
+
+<section class="block" id="todo">
+  <h2>出發前要做的事</h2>
+  <p>勾選只會記在這台裝置的瀏覽器裡</p>
+  <ul class="todo">
+    <li><label><input type="checkbox" data-k="hotel"><span>訂三筆飯店<small>免費取消期限（日本時間）：金澤1/16那晚到1月12日，高山到1月14日，金澤1/19那晚到1月15日</small></span></label></li>
+    <li><label><input type="checkbox" data-k="flight"><span>訂長榮BR158、BR157<small>詢問有沒有不含五辛的東方素餐</small></span></label></li>
+    <li><label><input type="checkbox" data-k="bus"><span>訂四段巴士<small>金澤到高山、高山到合掌村、合掌村到高山、高山到金澤</small></span></label></li>
+    <li><label><input type="checkbox" data-k="barrier"><span>寫信給Barrier確認五辛<small><a href="mailto:subee.barrier@gmail.com">subee.barrier@gmail.com</a></small></span></label></li>
+    <li><label><input type="checkbox" data-k="kakusho"><span>預約角正，確認五辛和一人用餐</span></label></li>
+    <li><label><input type="checkbox" data-k="irori"><span>預約いろり，確認1月18日有營業</span></label></li>
+    <li><label><input type="checkbox" data-k="weather"><span>1月11日前後查天氣和路況<small>還趕得上飯店的免費取消期限</small></span></label></li>
+    <li><label><input type="checkbox" data-k="pack"><span>帶防滑雪靴、厚襪、素泡麵和乾糧</span></label></li>
+  </ul>
+</section>
+
+<section class="block" id="cost">
+  <h2>預估費用</h2>
+  <p>一人份，不含機票、餐費和門票</p>
+  <div class="scroll"><table>
+    <thead><tr><th>項目</th><th>金額</th></tr></thead>
+    <tbody>
+      <tr><td>金澤，1月16日</td><td>11,475円</td></tr>
+      <tr><td>高山兩晚，含早餐</td><td>21,399円</td></tr>
+      <tr><td>金澤，1月19日</td><td>9,150円</td></tr>
+      <tr><td>金澤和高山來回巴士</td><td>8,800円</td></tr>
+      <tr><td>高山和合掌村來回巴士</td><td>5,800円</td></tr>
+      <tr><td>機場巴士來回</td><td>2,600円</td></tr>
+    </tbody>
+    <tfoot><tr><td>合計</td><td>59,224円</td></tr></tfoot>
+  </table></div>
+</section>
+</main>
+
+<footer><div class="wrap">價格、班次和營業資訊查詢於2026年12月30日，尚未完成預訂。出發前請再向航空公司、巴士公司和店家確認</div></footer>
+
+<script>
+(function(){
+  var t=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo'}).format(new Date());
+  document.querySelectorAll('.day').forEach(function(d){
+    if(d.dataset.date===t){d.classList.add('today');document.querySelector('nav a[href="#'+d.id+'"]').setAttribute('aria-current','date');}
+  });
+  document.querySelectorAll('.todo input').forEach(function(b){
+    var k='trip-'+b.dataset.k;
+    try{b.checked=localStorage.getItem(k)==='1';}catch(e){}
+    b.addEventListener('change',function(){try{localStorage.setItem(k,b.checked?'1':'0');}catch(e){}});
+  });
+  var big=document.getElementById('big');
+  big.querySelector('.ja').innerHTML=document.getElementById('ja').innerHTML;
+  document.getElementById('open').onclick=function(){big.showModal();};
+  document.getElementById('close').onclick=function(){big.close();};
+})();
+</script>
+</body>
+</html>
