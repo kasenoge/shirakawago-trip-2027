@@ -1,0 +1,1 @@
+# shirakawago-trip-2027
